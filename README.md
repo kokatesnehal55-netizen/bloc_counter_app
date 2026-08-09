@@ -1,17 +1,29 @@
-# bloc_counter_app
+# 📚 Study Tracker - Flutter BLoC
 
-A new Flutter project.
+A simple Study Tracker application built using Flutter and BLoC State Management.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+- ➕ Add Study Session
+- ➖ Remove Study Session
+- 🔄 Reset Daily Progress
+- 🎯 Maximum 10 Sessions
+- 📊 Progress Indicator
+- 🎉 Daily Goal Completed Message
+- 🔔 Reset SnackBar
+- 🧠 BLoC State Management
 
-A few resources to get you started if this is your first Flutter project:
+## 🔄 BLoC Flow
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+UI → Event → CounterBloc → State → UI
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- flutter_bloc
+- BLoC State Management
+
+## 📸 Output
+
+![Study Tracker Output](screenshots/study_tracker_output.png)
