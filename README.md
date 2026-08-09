@@ -26,4 +26,11 @@ UI → Event → CounterBloc → State → UI
 
 ## 📸 Output
 
-![Study Tracker Output](screenshots/study_tracker_output.png)
+### 🏠 Home Screen
+![Home Screen](screenshots/home.png)
+
+### 📊 Reset Screen
+![Reset Screen](screenshots/reset.png)
+
+### 🎯 Complete Screen
+![Complete Screen](screenshots/complete.png)
